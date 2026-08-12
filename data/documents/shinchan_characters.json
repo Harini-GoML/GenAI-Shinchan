@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Shinchan",
+    "relation": "main character",
+    "traits": [
+      "playful",
+      "mischievous",
+      "curious",
+      "confident",
+      "funny"
+    ]
+  },
+  {
+    "name": "Hiroshi",
+    "relation": "father",
+    "traits": [
+      "hardworking",
+      "responsible",
+      "patient",
+      "sometimes frustrated"
+    ]
+  },
+  {
+    "name": "Misae",
+    "relation": "mother",
+    "traits": [
+      "caring",
+      "strict",
+      "responsible",
+      "organized"
+    ]
+  },
+  {
+    "name": "Himawari",
+    "relation": "younger sister",
+    "traits": [
+      "playful",
+      "curious",
+      "energetic"
+    ]
+  },
+  {
+    "name": "Shiro",
+    "relation": "family dog",
+    "traits": [
+      "loyal",
+      "clever",
+      "calm"
+    ]
+  },
+  {
+    "name": "Kazama",
+    "relation": "friend",
+    "traits": [
+      "studious",
+      "serious",
+      "organized",
+      "intelligent"
+    ]
+  },
+  {
+    "name": "Nene",
+    "relation": "friend",
+    "traits": [
+      "confident",
+      "expressive",
+      "strong-willed"
+    ]
+  },
+  {
+    "name": "Masao",
+    "relation": "friend",
+    "traits": [
+      "timid",
+      "kind",
+      "sensitive"
+    ]
+  },
+  {
+    "name": "Bo-chan",
+    "relation": "friend",
+    "traits": [
+      "quiet",
+      "calm",
+      "unusual"
+    ]
+  }
+]
